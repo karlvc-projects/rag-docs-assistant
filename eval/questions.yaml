@@ -1,0 +1,33 @@
+# Each question names the section that holds its answer.
+- q: How quickly do I need to acknowledge a P1 page?
+  expect: On-call runbook (Acme Data Platform) > Paging and response times
+- q: A partner feed is late, what should I do?
+  expect: On-call runbook (Acme Data Platform) > Late feed procedure
+- q: Should I backfill a late feed by hand?
+  expect: On-call runbook (Acme Data Platform) > Late feed procedure
+- q: What goes in the weekly handover note?
+  expect: On-call runbook (Acme Data Platform) > Handover
+- q: How long are raw landing files kept?
+  expect: Data retention policy > Raw landing data
+- q: How long do we keep curated warehouse tables?
+  expect: Data retention policy > Warehouse tables
+- q: When must customer personal data be deleted after a request?
+  expect: Data retention policy > Personal data
+- q: How do analysts get access to a curated dataset?
+  expect: Requesting data access > Standard access
+- q: Who approves access to unmasked personal data and for how long?
+  expect: Requesting data access > Unmasked personal data
+- q: Can a service account get unmasked access?
+  expect: Requesting data access > Unmasked personal data
+- q: How do I add a new feed to the platform?
+  expect: Pipeline engineering standards > New feeds
+- q: What happens when a file fails validation?
+  expect: Pipeline engineering standards > Validation
+- q: How do we avoid duplicate rows when rerunning a day?
+  expect: Pipeline engineering standards > Idempotency
+- q: Why was my query blocked for scanning too much data?
+  expect: BigQuery cost guidelines > Query habits
+- q: When does long-term storage pricing apply?
+  expect: BigQuery cost guidelines > Storage
+- q: At what levels do budget alerts fire?
+  expect: BigQuery cost guidelines > Budgets
